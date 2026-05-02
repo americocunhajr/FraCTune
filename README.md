@@ -23,13 +23,13 @@
 ### Overview
 **FraCTune** was developed to tune fractional-order controllers for dynamical systems by solving nonconvex optimization problems via the cross-entropy method. The underlying results are reported in the following publication:
 More details are in the following paper:
-- *J. C. C. Basilio, J. G. Telles Ribeiro, T. R. Oliveira and A. Cunha Jr, Optimal tunning of fractional controllers via cross-entropy method, 2025 (under review)*
+- *J. C. C. Basilio, J. G. Telles Ribeiro, and A. Cunha Jr, Optimal tunning of fractional controllers via cross-entropy method, 2025 (under review)*
 
 Preprint available <a href="https://hal.archives-ouvertes.fr/xxx" target="_blank">here</a>.
 
 ### Features
-- Implements Cross-Entropy method for fractional-control tuning
-- Handles equality and inequality constraints using augmented Lagrangian method
+- Implements the Cross-Entropy method for fractional-control tuning
+- Handles equality and inequality constraints using the augmented Lagrangian method
 - Transparent "gray-box" optimizer with intuitive control parameters
 - Robust and scalable for moderately sized complex problems
 - Demonstrated applicability through select case studies
@@ -67,11 +67,11 @@ Simulations done with **FraCTune** are fully reproducible, as can be seen on thi
 
 ### Citing FracTune
 We ask the code users to cite the following manuscript in any publications reporting work done with our code:
-- *J. C. C. Basilio, J. G. Telles Ribeiro, T. R. Oliveira and A. Cunha Jr, Optimal tunning of fractional controllers via cross-entropy method, 2025 (under review)*
+- *J. C. C. Basilio, J. G. Telles Ribeiro, and A. Cunha Jr, Optimal tunning of fractional controllers via cross-entropy method, 2025 (under review)*
 
 ```
 @article{Basilio2024FraCTune,
-   author  = {J. C. C. Basilio and J. G. {Telles Ribeiro} and T. R. Oliveira and A {Cunha~Jr}},
+   author  = {J. C. C. Basilio and J. G. {Telles Ribeiro} and A {Cunha~Jr}},
    title   = {Optimal tunning of fractional controllers via cross-entropy method},
    journal = {Under Review},
    year    = {2025},
